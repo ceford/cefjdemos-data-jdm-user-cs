@@ -51,7 +51,7 @@ Dostupné zástupné značky se u jednotlivých e-mailů liší. Můžete přida
 
 Tato karta je k dispozici pouze v případě, že je položka *Nastavení pošty pro jednotlivé šablony* ve *Poštovní šablony: Možnosti* nastavena na *Ano*. Níže uvedený obrázek zobrazuje snímek obrazovky s položkou *Nastavení pošty* nastavenou na *Ne*. Pokud je nastavena na *Ano*, zobrazí se další pole formuláře, která přepíší možnosti pošty nastavené v Globální konfiguraci na kartě Server.
 
-![formulář pro úpravu poštovní šablony](../../../en/images/templates/mail-templates/04-mail-template-edit-options.png)
+![formulář pro úpravu poštovní šablony](../../../cs/images/templates/mail-templates/04-mail-template-edit-options.png)
 
 Chcete-li odeslat skrytou kopii odchozího e-mailu na konkrétní e-mailovou adresu, můžete ji zadat do pole *Odeslat kopii na e-mail*.
 
