@@ -21,34 +21,41 @@ potřebovat účet u hostingové služby, za který budete muset platit.
 Joomla! je aplikace, která závisí na třech položkách podpůrného softwaru:
 skriptovacím jazyku PHP, databázi (jedna z možností MySQL, MariaDB nebo
 PostgreSQL) a webovém serveru (jeden z možností Apache, Nginx, Microsoft IIS
-nebo ...). Minimální čísla verzí jsou uvedena v následujících tabulkách:
+nebo ...). V následujících
+tabulkách jsou uvedena čísla verzí:
+
+- **Doporučeno**: verze, kterou je vhodné používat, nebo novější.
+- **Podporováno**: nejnižší verze, pro kterou se v Joomla! opravují chyby.
+- **Minimum**: nejnižší verze, se kterou Joomla! funguje. Pokud používáte verzi
+  nižší než **Podporováno**, musíte případné problémy vyřešit sami.
+
+### Požadavky pro Joomla! 6.x
+
+| Software           | Doporučeno | Podporováno | Minimum   |
+|--------------------|------------|-------------|-----------|
+| PHP                | 8.4        | 8.3.0       | 8.3.0     |
+| **Databáze**       |            |             |           |
+| MySQL              | 8.4        | 8.0.13      | 8.0.13    |
+| MariaDB            | 12.0       | 10.6        | 10.4      |
+| PostgreSQL         | 17.6       | 14.0        | 12.0      |
+| **Webové servery** |            |             |           |
+| Apache             | 2.4        | 2.4         | Neuvedeno |
+| Nginx              | 1.29       | 1.26        | Neuvedeno |
+| Microsoft IIS      | 10         | 10          | Neuvedeno |
 
 ### Požadavky pro Joomla! 5.x
 
-| Software           | Doporučeno       | Minimum     |
-|--------------------|------------------|-------------|
-| PHP                | 8.3              | 8.1.0       |
-| **Databáze**       |                  |             |
-| MySQL              | 8.1              | 8.0.13      |
-| MariaDB            | 11.1.0           | 10.4.0      |
-| PostgreSQL         | 16.0             | 12.0        |
-| **Webové servery** |                  |             |
-| Apache             | 2.4              | 2.4         |
-| Nginx              | 1.25             | 1.21        |
-| Microsoft IIS      | 10               | 10          |
-
-### Požadavky pro Joomla! 4.x
-
-| Software           | Doporučeno       | Minimum     |
-|--------------------|------------------|-------------|
-| PHP                | 8.2              | 7.2.5       |
-| **Databáze**       |                  |             |
-| MySQL              | 8.0              | 5.6         |
-| PostgreSQL         | 11.0             | 11.0        |
-| **Webové servery** |                  |             |
-| Apache             | 2.4              | 2.4         |
-| Nginx              | 1.18             | 1.10        |
-| Microsoft IIS      | 10               | 8           |
+| Software           | Doporučeno | Podporováno | Minimum |
+|--------------------|------------|-------------|---------|
+| PHP                | 8.3        | 8.1.0       | 8.1.0   |
+| **Databáze**       |            |             |         |
+| MySQL              | 8.1        | 8.0.13      | 8.0.13  |
+| MariaDB            | 11.1.0     | 10.4.0      | 10.4.0  |
+| PostgreSQL         | 16.0       | 12.0        | 12.0    |
+| **Webové servery** |            |             |         |
+| Apache             | 2.4        | 2.4         | 2.4     |
+| Nginx              | 1.25       | 1.21        | 1.21    |
+| Microsoft IIS      | 10         | 10          | 10      |
 
 ## Hostingové služby
 
